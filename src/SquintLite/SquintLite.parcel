@@ -7,7 +7,7 @@
             "property": "AssemblyName"
         },
         "ApplicationName": "SquintLite",
-        "Version": "1.0.0",
+        "Version": "1.0.1",
         "Icon": "build/icons/favicon.ico",
         "Company": "Interactive 63"
     },

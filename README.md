@@ -22,7 +22,7 @@ Head to the [latest release](https://github.com/Interactive-63/squint-lite/relea
 
 | Platform | Download |
 |---|---|
-| Windows | `SquintLite-1.0.0-Windows-x64.exe` |
+| Windows | `SquintLite-1.0.1-Windows-x64.exe` |
 | macOS (Universal) | `SquintLite-1.0.0-macOS-Universal.dmg` |
 
 ## macOS Installation
