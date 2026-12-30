@@ -2,6 +2,8 @@
 
 A lightweight, always-on-top contrast checker for Windows and macOS. Built for graphic designers and artists who need quick WCAG contrast compliance checks without opening a browser or while offline.
 
+![SquintLite floating over a design, showing a contrast ratio of 3.03:1 with a pass or fail for each WCAG level](docs/squintlite.png)
+
 ## Features
 
 - Live contrast ratio calculation per WCAG 2.1
@@ -11,7 +13,7 @@ A lightweight, always-on-top contrast checker for Windows and macOS. Built for g
   - Graphical Objects and UI Components (AA)
 - Foreground alpha support with correct luminance blending
 - Colour picker with spectrum and component views
-- Screen eyedropper for sampling colours from anywhere on screen (Windows)
+- Screen eyedropper for sampling any colour on your main screen (Windows)
 - Always-on-top floating widget that stays visible over your work
 
 ## Download
